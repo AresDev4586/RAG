@@ -1,0 +1,183 @@
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ============================================
+# Entornos Virtuales
+# ============================================
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# ============================================
+# IDEs y Editores
+# ============================================
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ============================================
+# Variables de Entorno y Credenciales
+# ============================================
+.env
+.env.local
+.env.*.local
+*.env
+*.key
+*.pem
+*.p12
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+!requirements.txt
+!llms-free/requirements.txt
+!llms-free/models_catalog.json
+
+# Credenciales específicas (mantener el patrón pero ignorar archivos sensibles)
+**/client_secret*.json
+**/aerial-matrix*.json
+**/*credentials*.json
+**/*secret*.json
+
+# ============================================
+# Bases de Datos
+# ============================================
+# ChromaDB
+chroma/
+*.sqlite
+*.sqlite3
+*.db
+
+# ============================================
+# Docs
+# ============================================
+*not_read/
+*media/
+*.mp3
+res/
+
+# ============================================
+# Archivos Temporales y Logs
+# ============================================
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================
+# Archivos del Sistema Operativo
+# ============================================
+# Windows
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================
+# Archivos de Modelos y Datos Grandes
+# ============================================
+# Comentar si necesitas versionar estos archivos
+# *.pdf
+# *.mp3
+# *.mp4
+# *.zip
+# *.tar.gz
+
+# ============================================
+# Testing y Coverage
+# ============================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+*.cover
+.hostname
+
+# ============================================
+# MyPy
+# ============================================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ============================================
+# LangChain y ML/AI
+# ============================================
+# Modelos descargados
+models/
+*.bin
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.h5
+*.ckpt
+
+# Cache de Hugging Face
+.cache/
+huggingface/
+
+# ============================================
+# Archivos de Proyecto Específicos
+# ============================================
+# Mantener estructura pero ignorar contenido sensible
+# docs/not_read/  # Descomentar si no quieres versionar estos PDFs
+
